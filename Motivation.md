@@ -1,14 +1,14 @@
-#Motivation
+# Motivation
 
-The first point of contact for users starting to use [Epsilon](https://www.eclipse.org/epsilon/) langauges is usually through an Eclipse environment.
+The first point of contact for users starting to use [Epsilon](https://www.eclipse.org/epsilon/) languages is usually through an Eclipse environment.
 Inside Eclipse, each of the Epsilon languages provides a *Launch Configuration* dialog hat allows users to configure the context required for the execution of a given script.
 
 The *Launch Configuration* provides 5 main configuration options:
 
 - **Source:** Selects the script to run.
-- **Nodels:** Add and configure the models that are used by the script (Epsilon supports models from different technologies).
-- **Parameters:** Provide any external parameters requried by the script.
-- **Advanced:** Select a specifc implementation of the language engine
+- **Models:** Add and configure the models that are used by the script (Epsilon supports models from different technologies).
+- **Parameters:** Provide any external parameters required by the script.
+- **Advanced:** Select a specific implementation of the language engine
 - **Profiling** Configure profiling options. 
 
 When running in a non-eclipse environment, this configurations must also be done by the users. However, due to the internal implementation of Epsilon it is not straight forward to find where and when all the different configurations must be made.
@@ -22,7 +22,7 @@ module = createModule();
 module.parse(getFileURI(getSource()));
     
 if (module.getParseProblems().size() > 0) {
-	System.err.println("Parse errors occured...");
+	System.err.println("Parse errors occurred...");
 	for (ParseProblem problem : module.getParseProblems()) {
 		System.err.println(problem.toString());
 	}
